@@ -64,3 +64,7 @@ The official Help Center and developer references remain the sources for exact M
 ## License and help
 
 [MIT License](LICENSE). [Poptin Help Center](https://help.poptin.com/en/) · [Privacy](https://www.poptin.com/privacy-policy/) · [Terms](https://www.poptin.com/terms-of-service/).
+
+## Connect Poptin to your assistant
+
+For supported work in a Poptin account, install the official [Poptin Email Marketing plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af4987925088191b9b1d0e197b5476c) or use [Poptin’s official connector setup](https://developers.poptin.com/docs/mcp#connect-your-assistant) for Claude and other compatible assistants. If adding it manually, use the main server at `https://mcp.popt.in/mcp` and sign in to the intended account through OAuth. Reuse an existing main connection if it already exposes the tools you need. Installing the skills does not connect an account, and the connector is optional for planning, drafting, or auditing a public site. The separate Campaigns connector remains useful for campaign-only access; use the main connection when the workflow needs to manage reusable segments, contact properties, or subscription topics.

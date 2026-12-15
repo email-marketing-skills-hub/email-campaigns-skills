@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "automations-app-email-campaigns",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "14 practical AI agent skills for email campaign setup and managing email campaigns in Poptin. Connect with OAuth, draft newsletters and promotions, use saved templates or import custom HTML, preview eligible subscribers, build reusable segments, and manage contact properties. Check sender readiness, personalize safely, send a test, schedule with explicit approval, compare campaign analytics, design A/B tests, and use the documented REST API. Instruction-only; connect Poptin separately for account actions.",
   "author": {
     "name": "Poptin",
