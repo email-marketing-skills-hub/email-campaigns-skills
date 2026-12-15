@@ -1,0 +1,62 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "automations-app-email-campaigns",
+  "version": "1.0.0",
+  "description": "14 practical AI agent skills for email campaign setup and managing email campaigns in Poptin. Connect with OAuth, draft newsletters and promotions, use saved templates or import custom HTML, preview eligible subscribers, build reusable segments, and manage contact properties. Check sender readiness, personalize safely, send a test, schedule with explicit approval, compare campaign analytics, design A/B tests, and use the documented REST API. Instruction-only; connect Poptin separately for account actions.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://automations.app/",
+  "keywords": [
+    "email campaign",
+    "email campaigns",
+    "email marketing",
+    "newsletters",
+    "promotional email",
+    "email templates",
+    "custom html",
+    "email design upload",
+    "campaign scheduling",
+    "campaign analytics",
+    "email segmentation",
+    "subscriber targeting",
+    "contact properties",
+    "personalization",
+    "send test email",
+    "email A/B testing",
+    "campaign QA",
+    "Poptin",
+    "Poptin API",
+    "OAuth",
+    "agent skills",
+    "Automations.app"
+  ],
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Email Campaigns - Automations",
+        "shortDescription": "Run email campaigns in Poptin",
+        "longDescription": "14 practical AI agent skills for email campaign setup and managing email campaigns in Poptin. Connect with OAuth, draft newsletters and promotions, use saved templates or import custom HTML, preview eligible subscribers, build reusable segments, and manage contact properties. Check sender readiness, personalize safely, send a test, schedule with explicit approval, compare campaign analytics, design A/B tests, and use the documented REST API. Instruction-only; connect Poptin separately for account actions.",
+        "developerName": "Poptin",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Draft a Poptin newsletter from a saved template, preview eligible subscribers, and leave it unsent.",
+          "Compare my last five Poptin campaigns by unique clicks and suggest one improvement.",
+          "Review this email HTML and prepare it for the Poptin campaign editor without sending."
+        ],
+        "websiteURL": "https://automations.app/",
+        "supportURL": "https://help.poptin.com/en/",
+        "privacyPolicyURL": "https://www.poptin.com/privacy-policy/",
+        "termsOfServiceURL": "https://www.poptin.com/terms-of-service/",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  },
+  "repository": "https://github.com/email-marketing-skills-hub/email-campaigns-skills"
+}

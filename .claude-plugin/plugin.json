@@ -1,0 +1,39 @@
+{
+  "name": "automations-app-email-campaigns",
+  "version": "1.0.0",
+  "description": "14 practical AI agent skills for email campaign setup and managing email campaigns in Poptin. Connect with OAuth, draft newsletters and promotions, use saved templates or import custom HTML, preview eligible subscribers, build reusable segments, and manage contact properties. Check sender readiness, personalize safely, send a test, schedule with explicit approval, compare campaign analytics, design A/B tests, and use the documented REST API. Instruction-only; connect Poptin separately for account actions.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://automations.app/",
+  "keywords": [
+    "email campaign",
+    "email campaigns",
+    "email marketing",
+    "newsletters",
+    "promotional email",
+    "email templates",
+    "custom html",
+    "email design upload",
+    "campaign scheduling",
+    "campaign analytics",
+    "email segmentation",
+    "subscriber targeting",
+    "contact properties",
+    "personalization",
+    "send test email",
+    "email A/B testing",
+    "campaign QA",
+    "Poptin",
+    "Poptin API",
+    "OAuth",
+    "agent skills",
+    "Automations.app"
+  ],
+  "license": "MIT",
+  "displayName": "Email Campaigns - Automations.app",
+  "supportUrl": "https://help.poptin.com/en/",
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/email-marketing-skills-hub/email-campaigns-skills"
+}

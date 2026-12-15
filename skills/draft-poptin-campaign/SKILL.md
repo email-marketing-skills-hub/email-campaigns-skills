@@ -1,0 +1,14 @@
+---
+name: draft-poptin-campaign
+description: "Create or edit a Poptin newsletter, promotion, or announcement draft with verified sender details; never send it as part of drafting."
+---
+
+# Draft a campaign in Poptin
+
+1. Establish the goal, intended audience, name, subject, preheader, sender and the desired template or HTML. Reuse the approved offer and link; don't invent claims or urgency. Confirm account/subaccount and whether the user wants a saved draft or just offline copy.
+2. Look up the existing campaign by name if editing. Use its campaign UID for every subsequent step. For a new MCP draft, verify From and Reply-To individually or against an active verified sending domain; verify exact addresses before save. Use live sender settings and subject merge-tag resources. If sender details are missing, prepare the draft offline and name the blocker.
+3. On MCP, save setup with `save-email-campaign-setup`, then preview and save the intended audience, attach the selected design and read `get-email-campaign-launch-summary`. Reuse the original idempotency key if an identical create request can safely be retried under the live contract; inspect existing drafts before retrying an uncertain result. Confirm before creating a duplicate.
+4. In the dashboard, open **Email → Campaigns → New Campaign**. Set audience, setup, design, then check Summary. Leave it a draft. Do not select Send or Schedule.
+5. Reopen by UID and report draft state, sender, subject, design, eligible count and any incomplete step. Do not send a test as a side effect.
+
+Example: “Save a draft promoting the June webinar to subscribed attendees who opted in for event updates. Use our event template. Do not send.” [Poptin dashboard guide](https://help.poptin.com/en/article/how-to-create-an-email-campaign-7ynmx9/) · [MCP campaign workflow](https://github.com/Poptin-LTD/Poptin-MCP/blob/30340cd224a50b2f42a8a17fc346ab7a675c39cd/plugins/claude-email-campaigns/skills/manage-poptin-email-campaigns/SKILL.md).
