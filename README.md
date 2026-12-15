@@ -40,6 +40,10 @@ The commands use the [Skills CLI](https://github.com/vercel-labs/skills). For ma
 | [use-poptin-campaign-rest-api](skills/use-poptin-campaign-rest-api/SKILL.md) | Choose documented Poptin REST operations for campaign reports, status, custom contact fields, and one-off template emails. |
 | [plan-poptin-campaign-ab-test](skills/plan-poptin-campaign-ab-test/SKILL.md) | Design and read a Poptin email A/B test with one changed variable and no unsupported automatic launch. |
 
+## Complex workflows
+
+Start with the action you intend to take and the capability you can verify. The skills include deeper branches for multi-market campaigns, tested template and HTML changes, audience exclusions, low-volume experiments, and ambiguous send or job results. See [worked review scenarios](ADVANCED-WORKFLOWS.md).
+
 ## Start here
 
 - “Save a Poptin newsletter draft using our last product update template. Preview the eligible segment and don’t send.”
